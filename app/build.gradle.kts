@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.gepetinho"
+    namespace = "com.example.triptracking"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.example.gepetinho"
+        applicationId = "com.example.triptracking"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
